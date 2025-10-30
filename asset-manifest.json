@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vehicle-tracker/static/css/main.bc1ed852.css",
+    "main.js": "/vehicle-tracker/static/js/main.0d387bb8.js",
+    "static/js/453.888eed10.chunk.js": "/vehicle-tracker/static/js/453.888eed10.chunk.js",
+    "index.html": "/vehicle-tracker/index.html",
+    "main.bc1ed852.css.map": "/vehicle-tracker/static/css/main.bc1ed852.css.map",
+    "main.0d387bb8.js.map": "/vehicle-tracker/static/js/main.0d387bb8.js.map",
+    "453.888eed10.chunk.js.map": "/vehicle-tracker/static/js/453.888eed10.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bc1ed852.css",
+    "static/js/main.0d387bb8.js"
+  ]
+}
